@@ -1,0 +1,10 @@
+learner_id,test_number,mode,frustration_score,timestamp
+1,1,kinesthetic,"(0.28, 'Low frustration')",2025-09-04 03:35:23
+1,1,kinesthetic,"(0.38, 'Low frustration')",2025-09-04 12:32:53
+1,1,visual,"(0.35, 'Low frustration')",2025-09-04 20:42:47
+1,1,visual,"(0.5, 'Moderate frustration')",2025-09-04 21:07:53
+1,1,visual,"(0.29, 'Low frustration')",2025-09-04 21:31:19
+1,1,visual,"(0.06, 'Low frustration')",2025-09-05 01:00:04
+1,1,auditory,"(0.18, 'Low frustration')",2025-09-05 01:23:37
+1,1,kinesthetic,"(0.01, 'Low frustration')",2025-09-05 01:38:45
+1,1,visual,"(0.41, 'Moderate frustration')",2025-09-05 12:34:36

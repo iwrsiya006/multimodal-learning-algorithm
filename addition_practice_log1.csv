@@ -1,0 +1,46 @@
+learner_id,test_number,mode,question,answer,response,correct,skipped,emotion,response_time,timestamp
+1,1,kinesthetic,Drag 2 stars ⭐⭐ into the box. Then drag 1 more ⭐. How many stars total?,3,3,True,False,fear,6.376735210418701,2025-09-04 03:34:24
+1,1,kinesthetic,Move 3 apples 🍎🍎🍎 into the basket. Then add 2 more 🍎🍎. Count them.,5,4,False,False,neutral,9.552513599395752,2025-09-04 03:34:39
+1,1,kinesthetic,Tap the screen 4 times. Now tap 2 more times. How many taps total?,6,6,True,False,neutral,9.328336477279663,2025-09-04 03:34:53
+1,1,kinesthetic,Put 5 blocks 🟥🟥🟥🟥🟥 together. Then add 3 more 🟥🟥🟥. How many now?,8,4,False,False,neutral,7.9329564571380615,2025-09-04 03:35:06
+1,1,kinesthetic,"Drag 1 balloon 🎈, then drag 6 more 🎈🎈🎈🎈🎈🎈. How many balloons total?",7,7,True,False,neutral,12.225934743881226,2025-09-04 03:35:23
+1,1,kinesthetic,Drag 2 stars ⭐⭐ into the box. Then drag 1 more ⭐. How many stars total?,3,3,True,False,angry,12.036690950393677,2025-09-04 12:31:19
+1,1,kinesthetic,Move 3 apples 🍎🍎🍎 into the basket. Then add 2 more 🍎🍎. Count them.,5,5,True,False,angry,32.89377307891846,2025-09-04 12:31:54
+1,1,kinesthetic,Tap the screen 4 times. Now tap 2 more times. How many taps total?,6,4,False,False,angry,14.238201141357422,2025-09-04 12:32:11
+1,1,kinesthetic,Put 5 blocks 🟥🟥🟥🟥🟥 together. Then add 3 more 🟥🟥🟥. How many now?,8,8,True,False,angry,20.988454818725586,2025-09-04 12:32:34
+1,1,kinesthetic,"Drag 1 balloon 🎈, then drag 6 more 🎈🎈🎈🎈🎈🎈. How many balloons total?",7,7,True,False,angry,17.403602838516235,2025-09-04 12:32:53
+1,1,visual,You see 1 dog 🐶. Then I bring 2 more 🐶🐶. How many dogs in total?,3,3,True,False,angry,66.797110080719,2025-09-04 20:41:54
+1,1,visual,Look at these 3 apples 🍎🍎🍎. Then I add 1 more 🍎. How many now?,4,4,True,False,angry,5.593538761138916,2025-09-04 20:42:02
+1,1,visual,You see 5 stars ⭐⭐⭐⭐⭐. Add 2 more ⭐⭐. How many stars?,7,7,True,False,fear,27.308521032333374,2025-09-04 20:42:32
+1,1,visual,There are 2 balloons 🎈🎈. Then 4 more 🎈🎈🎈🎈. How many balloons in total?,6,6,True,False,angry,4.79873514175415,2025-09-04 20:42:39
+1,1,visual,I have 4 cars 🚗🚗🚗🚗. My friend gives me 3 more 🚗🚗🚗. How many cars do I have?,7,7,True,False,angry,5.406166076660156,2025-09-04 20:42:47
+1,1,visual,You see 1 dog 🐶. Then I bring 2 more 🐶🐶. How many dogs in total?,3,3,True,False,angry,3.6171109676361084,2025-09-04 21:07:16
+1,1,visual,Look at these 3 apples 🍎🍎🍎. Then I add 1 more 🍎. How many now?,4,1,False,False,angry,8.627010822296143,2025-09-04 21:07:27
+1,1,visual,You see 5 stars ⭐⭐⭐⭐⭐. Add 2 more ⭐⭐. How many stars?,7,5,False,False,angry,5.873457193374634,2025-09-04 21:07:36
+1,1,visual,There are 2 balloons 🎈🎈. Then 4 more 🎈🎈🎈🎈. How many balloons in total?,6,6,True,False,angry,5.8695971965789795,2025-09-04 21:07:44
+1,1,visual,I have 4 cars 🚗🚗🚗🚗. My friend gives me 3 more 🚗🚗🚗. How many cars do I have?,7,7,True,False,angry,6.104820013046265,2025-09-04 21:07:53
+1,1,visual,You see 1 dog 🐶. Then I bring 2 more 🐶🐶. How many dogs in total?,3,3,True,False,angry,8.065847873687744,2025-09-04 21:30:21
+1,1,visual,Look at these 3 apples 🍎🍎🍎. Then I add 1 more 🍎. How many now?,4,4,True,False,angry,3.933562755584717,2025-09-04 21:30:27
+1,1,visual,You see 5 stars ⭐⭐⭐⭐⭐. Add 2 more ⭐⭐. How many stars?,7,7,True,False,angry,4.602170944213867,2025-09-04 21:30:35
+1,1,visual,There are 2 balloons 🎈🎈. Then 4 more 🎈🎈🎈🎈. How many balloons in total?,6,6,True,False,angry,10.265374898910522,2025-09-04 21:30:47
+1,1,visual,I have 4 cars 🚗🚗🚗🚗. My friend gives me 3 more 🚗🚗🚗. How many cars do I have?,7,7,True,False,angry,29.102705001831055,2025-09-04 21:31:19
+1,1,visual,You see 1 dog 🐶. Then I bring 2 more 🐶🐶. How many dogs in total?,3,3,True,False,happy,3.933516025543213,2025-09-05 00:59:38
+1,1,visual,Look at these 3 apples 🍎🍎🍎. Then I add 1 more 🍎. How many now?,4,4,True,False,happy,2.8298850059509277,2025-09-05 00:59:43
+1,1,visual,You see 5 stars ⭐⭐⭐⭐⭐. Add 2 more ⭐⭐. How many stars?,7,7,True,False,sad,6.399996995925903,2025-09-05 00:59:52
+1,1,visual,There are 2 balloons 🎈🎈. Then 4 more 🎈🎈🎈🎈. How many balloons in total?,6,6,True,False,sad,3.847932815551758,2025-09-05 00:59:58
+1,1,visual,I have 4 cars 🚗🚗🚗🚗. My friend gives me 3 more 🚗🚗🚗. How many cars do I have?,7,7,True,False,calm,3.1370699405670166,2025-09-05 01:00:04
+1,1,auditory,You had 2 toys. Your friend gave you 3 more toys. How many toys do you have now?,5,5,True,False,calm,8.16760778427124,2025-09-05 01:22:52
+1,1,auditory,There were 4 birds in a tree. 1 more bird came. How many birds are in the tree?,5,5,True,False,neutral,5.859400033950806,2025-09-05 01:23:01
+1,1,auditory,You have 3 cookies. Mom gives you 4 more cookies. How many cookies in total?,7,1,False,False,focused,21.730818033218384,2025-09-05 01:23:25
+1,1,auditory,I saw 5 cats. Then I saw 2 more cats. How many cats did I see altogether?,7,7,True,False,frustrated,3.9932961463928223,2025-09-05 01:23:31
+1,1,auditory,You collected 6 shells. You found 1 more shell. How many shells do you have?,7,1,False,False,engaged,2.66259503364563,2025-09-05 01:23:37
+1,1,kinesthetic,Drag 2 stars ⭐⭐ into the box. Then drag 1 more ⭐. How many stars total?,3,3,True,False,calm,10.335592985153198,2025-09-05 01:36:34
+1,1,kinesthetic,Move 3 apples 🍎🍎🍎 into the basket. Then add 2 more 🍎🍎. Count them.,5,5,True,False,frustrated,16.92931318283081,2025-09-05 01:36:53
+1,1,kinesthetic,Tap the screen 4 times. Now tap 2 more times. How many taps total?,6,6,True,False,neutral,26.630678176879883,2025-09-05 01:37:23
+1,1,kinesthetic,Put 5 blocks 🟥🟥🟥🟥🟥 together. Then add 3 more 🟥🟥🟥. How many now?,8,8,True,False,focused,31.94023036956787,2025-09-05 01:37:57
+1,1,kinesthetic,"Drag 1 balloon 🎈, then drag 6 more 🎈🎈🎈🎈🎈🎈. How many balloons total?",7,7,True,False,calm,45.28342819213867,2025-09-05 01:38:45
+1,1,visual,You see 1 dog 🐶. Then I bring 2 more 🐶🐶. How many dogs in total?,3,3,True,False,focused,5.6216230392456055,2025-09-05 12:34:09
+1,1,visual,Look at these 3 apples 🍎🍎🍎. Then I add 1 more 🍎. How many now?,4,1,False,False,neutral,4.532799959182739,2025-09-05 12:34:16
+1,1,visual,You see 5 stars ⭐⭐⭐⭐⭐. Add 2 more ⭐⭐. How many stars?,7,4,False,False,frustrated,10.649013042449951,2025-09-05 12:34:29
+1,1,visual,There are 2 balloons 🎈🎈. Then 4 more 🎈🎈🎈🎈. How many balloons in total?,6,2,False,False,calm,1.4515979290008545,2025-09-05 12:34:32
+1,1,visual,I have 4 cars 🚗🚗🚗🚗. My friend gives me 3 more 🚗🚗🚗. How many cars do I have?,7,45,False,False,focused,1.7712461948394775,2025-09-05 12:34:36

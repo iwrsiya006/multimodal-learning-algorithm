@@ -1,0 +1,140 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+ * Debugger is active!
+ * Debugger PIN: 230-591-858
+⚠️  DeepFace not available - using mock emotion detection
+Advanced emotion tracking loaded for subtraction practice
+Frustration analysis loaded for subtraction practice
+Subtraction Learning App with Emotion Tracking
+==================================================
+Starting the application in visual mode...
+Features included:
+   • Real-time emotion tracking during practice
+   • Frustration analysis (no CSV logging)
+   • Visual learning mode
+   • Auditory learning mode
+   • Kinesthetic learning mode
+   • Practice session (no CSV logging)
+   • Camera initialization before each question
+
+Browser will open automatically...
+Subtraction practice with emotion tracking loaded in visual mode!
+Starting Flask server on http://localhost:5003
+Ready for practice! The browser should open automatically.
+
+Note: Camera initializes before each question for emotion tracking.
+All emotion data stays on your computer - nothing is sent anywhere!
+
+Error starting the application: [Errno 9] Bad file descriptor
+
+Troubleshooting tips:
+   1. Make sure you have installed the requirements:
+      pip install -r requirements.txt
+   2. Check that your camera is not being used by another app
+   3. Make sure Python has camera permissions
+   4. Check that preferred_modes.csv exists
+
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+ * Debugger is active!
+ * Debugger PIN: 230-591-858
+⚠️  DeepFace not available - using mock emotion detection
+Advanced emotion tracking loaded for subtraction practice
+Frustration analysis loaded for subtraction practice
+Subtraction Learning App with Emotion Tracking
+==================================================
+Starting the application in visual mode...
+Features included:
+   • Real-time emotion tracking during practice
+   • Frustration analysis (no CSV logging)
+   • Visual learning mode
+   • Auditory learning mode
+   • Kinesthetic learning mode
+   • Practice session (no CSV logging)
+   • Camera initialization before each question
+
+Browser will open automatically...
+Subtraction practice with emotion tracking loaded in visual mode!
+Starting Flask server on http://localhost:5003
+Ready for practice! The browser should open automatically.
+
+Note: Camera initializes before each question for emotion tracking.
+All emotion data stays on your computer - nothing is sent anywhere!
+
+Error starting the application: [Errno 9] Bad file descriptor
+
+Troubleshooting tips:
+   1. Make sure you have installed the requirements:
+      pip install -r requirements.txt
+   2. Check that your camera is not being used by another app
+   3. Make sure Python has camera permissions
+   4. Check that preferred_modes.csv exists
+
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+ * Debugger is active!
+ * Debugger PIN: 230-591-858
+⚠️  DeepFace not available - using mock emotion detection
+Advanced emotion tracking loaded for subtraction practice
+Frustration analysis loaded for subtraction practice
+Subtraction Learning App with Emotion Tracking
+==================================================
+Starting the application in visual mode...
+Features included:
+   • Real-time emotion tracking during practice
+   • Frustration analysis (no CSV logging)
+   • Visual learning mode
+   • Auditory learning mode
+   • Kinesthetic learning mode
+   • Practice session (no CSV logging)
+   • Camera initialization before each question
+
+Browser will open automatically...
+Subtraction practice with emotion tracking loaded in visual mode!
+Starting Flask server on http://localhost:5003
+Ready for practice! The browser should open automatically.
+
+Note: Camera initializes before each question for emotion tracking.
+All emotion data stays on your computer - nothing is sent anywhere!
+
+Error starting the application: [Errno 9] Bad file descriptor
+
+Troubleshooting tips:
+   1. Make sure you have installed the requirements:
+      pip install -r requirements.txt
+   2. Check that your camera is not being used by another app
+   3. Make sure Python has camera permissions
+   4. Check that preferred_modes.csv exists
+
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+ * Debugger is active!
+ * Debugger PIN: 230-591-858
+⚠️  DeepFace not available - using mock emotion detection
+Advanced emotion tracking loaded for subtraction practice
+Frustration analysis loaded for subtraction practice
+Subtraction Learning App with Emotion Tracking
+==================================================
+Starting the application in visual mode...
+Features included:
+   • Real-time emotion tracking during practice
+   • Frustration analysis (no CSV logging)
+   • Visual learning mode
+   • Auditory learning mode
+   • Kinesthetic learning mode
+   • Practice session (no CSV logging)
+   • Camera initialization before each question
+
+Browser will open automatically...
+Subtraction practice with emotion tracking loaded in visual mode!
+Starting Flask server on http://localhost:5003
+Ready for practice! The browser should open automatically.
+
+Note: Camera initializes before each question for emotion tracking.
+All emotion data stays on your computer - nothing is sent anywhere!
+
+Error starting the application: [Errno 9] Bad file descriptor
+
+Troubleshooting tips:
+   1. Make sure you have installed the requirements:
+      pip install -r requirements.txt
+   2. Check that your camera is not being used by another app
+   3. Make sure Python has camera permissions
+   4. Check that preferred_modes.csv exists
+

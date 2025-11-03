@@ -1,0 +1,31 @@
+learner_id,test_number,mode,question,answer,response,correct,skipped,emotion,response_time,timestamp
+1,1,kinesthetic,Main Box has 5 blocks 🟥🟥🟥🟥🟥. Remove 2 blocks. How many blocks are left?,3,3,True,False,neutral,7.586858510971069,2025-09-04 04:01:04
+1,1,kinesthetic,Main Box has 6 stars ⭐⭐⭐⭐⭐⭐. Remove 3 stars. How many stars are left?,3,3,True,False,neutral,6.781048059463501,2025-09-04 04:01:16
+1,1,kinesthetic,Main Box has 7 apples 🍎🍎🍎🍎🍎🍎🍎. Remove 4 apples. How many apples are left?,3,2,False,False,neutral,8.01403546333313,2025-09-04 04:01:29
+1,1,kinesthetic,Main Box has 4 hearts 💖💖💖💖. Remove 1 heart. How many hearts are left?,3,3,True,False,neutral,6.573909044265747,2025-09-04 04:01:41
+1,1,kinesthetic,Main Box has 8 balloons 🎈🎈🎈🎈🎈🎈🎈🎈. Remove 5 balloons. How many balloons are left?,3,6,False,False,neutral,16.867613315582275,2025-09-04 04:02:03
+1,1,visual,You see 3 cats 🐱🐱🐱. 1 cat runs away. How many cats are left?,2,2,True,False,angry,12.59794306755066,2025-09-04 21:36:56
+1,1,visual,There are 6 stars ⭐⭐⭐⭐⭐⭐. Take away 2 stars. How many now?,4,2,False,False,angry,6.058334112167358,2025-09-04 21:37:05
+1,1,visual,You see 5 balloons 🎈🎈🎈🎈🎈. 3 fly away. How many left?,2,2,True,False,angry,11.427106142044067,2025-09-04 21:37:19
+1,1,visual,You see 8 fish 🐟🐟🐟🐟🐟🐟🐟🐟. 5 swim away. How many left?,3,3,True,False,fear,9.750954866409302,2025-09-04 21:37:31
+1,1,visual,There are 7 apples 🍎🍎🍎🍎🍎🍎🍎. You eat 4. How many apples left?,3,3,True,False,fear,104.54515886306763,2025-09-04 21:39:18
+1,1,visual,You see 3 cats 🐱🐱🐱. 1 cat 🐱 runs away. How many cats are left?,2,2,True,False,angry,8.736308813095093,2025-09-04 21:51:22
+1,1,visual,There are 6 stars ⭐⭐⭐⭐⭐⭐. Take away 2 stars ⭐⭐. How many now?,4,4,True,False,angry,3.252840042114258,2025-09-04 21:51:28
+1,1,visual,You see 5 balloons 🎈🎈🎈🎈🎈. 3 fly away 🎈🎈🎈. How many left?,2,2,True,False,angry,5.927682161331177,2025-09-04 21:51:36
+1,1,visual,You see 8 fish 🐟🐟🐟🐟🐟🐟🐟🐟. 5 swim away 🐟🐟🐟🐟🐟. How many left?,3,2,False,False,angry,3.93723201751709,2025-09-04 21:51:43
+1,1,visual,There are 7 apples 🍎🍎🍎🍎🍎🍎🍎. You eat 4 🍎🍎🍎🍎. How many apples left?,3,3,True,False,angry,4.4290220737457275,2025-09-04 21:51:50
+1,1,visual,You see 3 cats 🐱🐱🐱. 1 cat 🐱 runs away. How many cats are left?,2,3,False,False,angry,5.261911153793335,2025-09-04 22:22:59
+1,1,visual,There are 6 stars ⭐⭐⭐⭐⭐⭐. Take away 2 stars ⭐⭐. How many now?,4,3,False,False,angry,1.766556978225708,2025-09-04 22:23:03
+1,1,visual,You see 5 balloons 🎈🎈🎈🎈🎈. 3 fly away 🎈🎈🎈. How many left?,2,3,False,False,angry,5.822420358657837,2025-09-04 22:23:12
+1,1,visual,You see 8 fish 🐟🐟🐟🐟🐟🐟🐟🐟. 5 swim away 🐟🐟🐟🐟🐟. How many left?,3,3,True,False,angry,1.7734730243682861,2025-09-04 22:23:16
+1,1,visual,There are 7 apples 🍎🍎🍎🍎🍎🍎🍎. You eat 4 🍎🍎🍎🍎. How many apples left?,3,2,False,False,angry,2.273883819580078,2025-09-04 22:23:21
+1,1,visual,You see 3 cats 🐱🐱🐱. 1 cat 🐱 runs away. How many cats are left?,2,2,True,False,neutral,4.07619571685791,2025-09-05 01:00:39
+1,1,visual,There are 6 stars ⭐⭐⭐⭐⭐⭐. Take away 2 stars ⭐⭐. How many now?,4,4,True,False,frustrated,7.399463176727295,2025-09-05 01:00:49
+1,1,visual,You see 5 balloons 🎈🎈🎈🎈🎈. 3 fly away 🎈🎈🎈. How many left?,2,2,True,False,neutral,3.8949990272521973,2025-09-05 01:00:56
+1,1,visual,You see 8 fish 🐟🐟🐟🐟🐟🐟🐟🐟. 5 swim away 🐟🐟🐟🐟🐟. How many left?,3,3,True,False,focused,3.148775815963745,2025-09-05 01:01:01
+1,1,visual,There are 7 apples 🍎🍎🍎🍎🍎🍎🍎. You eat 4 🍎🍎🍎🍎. How many apples left?,3,3,True,False,sad,4.132697820663452,2025-09-05 01:01:08
+1,1,auditory,You had 4 cookies. You ate 1 cookie. How many left?,3,3,True,False,happy,9.221174001693726,2025-09-05 01:33:05
+1,1,auditory,You had 7 toys. You gave 2 away. How many toys left?,5,5,True,False,sad,3.3944687843322754,2025-09-05 01:33:11
+1,1,auditory,You had 9 marbles. 3 rolled away. How many now?,6,12,False,False,neutral,6.013606786727905,2025-09-05 01:33:19
+1,1,auditory,You had 6 candies. You ate 5. How many left?,1,11,False,False,focused,4.088759660720825,2025-09-05 01:33:26
+1,1,auditory,You had 5 pencils. You lost 2. How many pencils now?,3,4,False,False,frustrated,3.253812074661255,2025-09-05 01:33:32

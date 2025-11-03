@@ -1,0 +1,1453 @@
+learner_id,test_number,mode,question,response_time_sec,correct,skipped,emotion
+1,1,visual,How many stars ⭐ can you count?,2.73,True,False,neutral
+1,1,visual,Count the apples 🍎 in the picture,1.89,True,False,neutral
+1,1,visual,How many circles 🔵 do you see?,2.65,True,False,happy
+1,1,visual,Look at these hearts ❤️. How many are there?,8.12,True,False,neutral
+1,1,visual,Count the balloons 🎈 floating here,2.45,True,False,neutral
+1,1,visual,How many flowers 🌸 are blooming?,4.9,True,False,neutral
+1,1,visual,Count the cars 🚗 on the road,2.08,True,False,neutral
+1,1,visual,How many cats 🐱 are playing?,1.56,False,True,neutral
+1,1,visual,Look at the diamonds 💎. Count them all!,0.8,False,True,neutral
+1,1,visual,How many fish 🐟 are swimming?,3.8,True,False,neutral
+1,2,kinesthetic,kinesthetic_task_1.html,4.41,True,False,angry
+1,2,kinesthetic,kinesthetic_task_2.html,7.04,True,False,angry
+1,2,kinesthetic,kinesthetic_task_3.html,10.23,True,False,angry
+1,2,kinesthetic,kinesthetic_task_4.html,8.45,True,False,angry
+1,2,kinesthetic,kinesthetic_task_5.html,6.02,True,False,angry
+1,2,kinesthetic,kinesthetic_task_6.html,6.99,True,False,angry
+1,2,kinesthetic,kinesthetic_task_7.html,27.89,True,False,neutral
+1,2,kinesthetic,kinesthetic_task_8.html,8.08,True,False,angry
+1,2,kinesthetic,kinesthetic_task_9.html,13.72,True,False,angry
+1,2,kinesthetic,kinesthetic_task_10.html,9.36,True,False,angry
+1,3,kinesthetic,kinesthetic_task_1.html,2.34,True,False,angry
+1,3,kinesthetic,kinesthetic_task_2.html,0.38,True,False,angry
+1,3,kinesthetic,kinesthetic_task_3.html,0.33,True,False,angry
+1,3,kinesthetic,kinesthetic_task_4.html,0.25,True,False,angry
+1,3,kinesthetic,kinesthetic_task_5.html,0.32,True,False,angry
+1,3,kinesthetic,kinesthetic_task_6.html,0.25,True,False,angry
+1,3,kinesthetic,kinesthetic_task_7.html,0.39,True,False,angry
+1,3,kinesthetic,kinesthetic_task_8.html,0.65,True,False,angry
+1,3,kinesthetic,kinesthetic_task_9.html,121.75,True,False,sad
+1,3,kinesthetic,kinesthetic_task_10.html,10.53,True,False,angry
+1,3,kinesthetic,kinesthetic_task_1.html,2.34,True,False,angry
+1,3,kinesthetic,kinesthetic_task_2.html,0.38,True,False,angry
+1,3,kinesthetic,kinesthetic_task_3.html,0.33,True,False,angry
+1,3,kinesthetic,kinesthetic_task_4.html,0.25,True,False,angry
+1,3,kinesthetic,kinesthetic_task_5.html,0.32,True,False,angry
+1,3,kinesthetic,kinesthetic_task_6.html,0.25,True,False,angry
+1,3,kinesthetic,kinesthetic_task_7.html,0.39,True,False,angry
+1,3,kinesthetic,kinesthetic_task_8.html,0.65,True,False,angry
+1,3,kinesthetic,kinesthetic_task_9.html,121.75,True,False,sad
+1,3,kinesthetic,kinesthetic_task_10.html,10.53,True,False,angry
+1,3,kinesthetic,kinesthetic_task_10.html,13.06,True,False,angry
+1,4,visual,How many stars ⭐ can you count?,10.02,True,False,angry
+1,4,visual,Count the apples 🍎 in the picture,4.94,True,False,angry
+1,4,visual,How many circles 🔵 do you see?,7.25,True,False,angry
+1,4,visual,Look at these hearts ❤️. How many are there?,3.67,True,False,angry
+1,4,visual,Count the balloons 🎈 floating here,2.7,True,False,angry
+1,4,visual,How many flowers 🌸 are blooming?,8.82,True,False,angry
+1,4,visual,Count the cars 🚗 on the road,2.96,True,False,angry
+1,4,visual,How many cats 🐱 are playing?,2.54,True,False,angry
+1,4,visual,Look at the diamonds 💎. Count them all!,2.9,True,False,sad
+1,4,visual,How many fish 🐟 are swimming?,11.15,True,False,angry
+1,5,kinesthetic,kinesthetic_task_1.html,16.99,True,False,angry
+1,5,kinesthetic,kinesthetic_task_2.html,13466.0,True,False,sad
+1,5,kinesthetic,kinesthetic_task_3.html,7.44,True,False,angry
+1,5,kinesthetic,kinesthetic_task_4.html,5.41,True,False,angry
+1,5,kinesthetic,kinesthetic_task_5.html,6.3,True,False,angry
+1,5,kinesthetic,kinesthetic_task_6.html,12.85,True,False,angry
+1,5,kinesthetic,kinesthetic_task_7.html,5.45,True,False,angry
+1,5,kinesthetic,kinesthetic_task_8.html,8.52,True,False,angry
+1,5,kinesthetic,kinesthetic_task_9.html,11.24,True,False,angry
+1,5,kinesthetic,kinesthetic_task_10.html,7.17,True,False,angry
+1,5,kinesthetic,kinesthetic_task_1.html,16.99,True,False,angry
+1,5,kinesthetic,kinesthetic_task_2.html,13466.0,True,False,sad
+1,5,kinesthetic,kinesthetic_task_3.html,7.44,True,False,angry
+1,5,kinesthetic,kinesthetic_task_4.html,5.41,True,False,angry
+1,5,kinesthetic,kinesthetic_task_5.html,6.3,True,False,angry
+1,5,kinesthetic,kinesthetic_task_6.html,12.85,True,False,angry
+1,5,kinesthetic,kinesthetic_task_7.html,5.45,True,False,angry
+1,5,kinesthetic,kinesthetic_task_8.html,8.52,True,False,angry
+1,5,kinesthetic,kinesthetic_task_9.html,11.24,True,False,angry
+1,5,kinesthetic,kinesthetic_task_10.html,7.17,True,False,angry
+1,5,kinesthetic,kinesthetic_task_10.html,9.65,True,False,angry
+1,6,visual,How many stars ⭐ can you count?,6.78,True,False,angry
+1,6,visual,Count the apples 🍎 in the picture,2.29,True,False,angry
+1,6,visual,How many circles 🔵 do you see?,2.48,True,False,angry
+1,6,visual,Look at these hearts ❤️. How many are there?,4.01,True,False,angry
+1,6,visual,Count the balloons 🎈 floating here,2.95,True,False,angry
+1,6,visual,How many flowers 🌸 are blooming?,10.18,True,False,angry
+1,6,visual,Count the cars 🚗 on the road,6.23,True,False,angry
+1,6,visual,How many cats 🐱 are playing?,3.19,True,False,angry
+1,6,visual,Look at the diamonds 💎. Count them all!,5.1,True,False,angry
+1,6,visual,How many fish 🐟 are swimming?,5.31,True,False,angry
+1,7,kinesthetic,kinesthetic_task_1.html,5.76,True,False,angry
+1,7,kinesthetic,kinesthetic_task_2.html,7.6,True,False,angry
+1,7,kinesthetic,kinesthetic_task_3.html,4.52,True,False,angry
+1,7,kinesthetic,kinesthetic_task_4.html,2.59,True,False,angry
+1,7,kinesthetic,kinesthetic_task_5.html,8.24,True,False,angry
+1,7,kinesthetic,kinesthetic_task_6.html,4.02,True,False,angry
+1,7,kinesthetic,kinesthetic_task_7.html,9.55,True,False,angry
+1,7,kinesthetic,kinesthetic_task_8.html,6.43,True,False,angry
+1,7,kinesthetic,kinesthetic_task_9.html,18.19,True,False,angry
+1,7,kinesthetic,kinesthetic_task_10.html,26.72,True,False,neutral
+1,7,kinesthetic,kinesthetic_task_1.html,5.76,True,False,angry
+1,7,kinesthetic,kinesthetic_task_2.html,7.6,True,False,angry
+1,7,kinesthetic,kinesthetic_task_3.html,4.52,True,False,angry
+1,7,kinesthetic,kinesthetic_task_4.html,2.59,True,False,angry
+1,7,kinesthetic,kinesthetic_task_5.html,8.24,True,False,angry
+1,7,kinesthetic,kinesthetic_task_6.html,4.02,True,False,angry
+1,7,kinesthetic,kinesthetic_task_7.html,9.55,True,False,angry
+1,7,kinesthetic,kinesthetic_task_8.html,6.43,True,False,angry
+1,7,kinesthetic,kinesthetic_task_9.html,18.19,True,False,angry
+1,7,kinesthetic,kinesthetic_task_10.html,26.72,True,False,neutral
+1,7,kinesthetic,kinesthetic_task_10.html,29.12,True,False,neutral
+1,7,kinesthetic,kinesthetic_task_1.html,5.76,True,False,angry
+1,7,kinesthetic,kinesthetic_task_2.html,7.6,True,False,angry
+1,7,kinesthetic,kinesthetic_task_3.html,4.52,True,False,angry
+1,7,kinesthetic,kinesthetic_task_4.html,2.59,True,False,angry
+1,7,kinesthetic,kinesthetic_task_5.html,8.24,True,False,angry
+1,7,kinesthetic,kinesthetic_task_6.html,4.02,True,False,angry
+1,7,kinesthetic,kinesthetic_task_7.html,9.55,True,False,angry
+1,7,kinesthetic,kinesthetic_task_8.html,6.43,True,False,angry
+1,7,kinesthetic,kinesthetic_task_9.html,18.19,True,False,angry
+1,7,kinesthetic,kinesthetic_task_10.html,26.72,True,False,neutral
+1,7,kinesthetic,kinesthetic_task_10.html,29.12,True,False,neutral
+1,7,kinesthetic,kinesthetic_task_10.html,30.83,True,False,neutral
+1,8,visual,How many stars ⭐ can you count?,7.88,True,False,angry
+1,8,visual,Count the apples 🍎 in the picture,4.52,True,False,angry
+1,8,visual,How many circles 🔵 do you see?,2.6,True,False,angry
+1,8,visual,Look at these hearts ❤️. How many are there?,4.25,True,False,angry
+1,8,visual,Count the balloons 🎈 floating here,2.29,True,False,angry
+1,8,visual,How many flowers 🌸 are blooming?,6.12,True,False,angry
+1,8,visual,Count the cars 🚗 on the road,6.83,True,False,angry
+1,8,visual,How many cats 🐱 are playing?,2.56,True,False,angry
+1,8,visual,Look at the diamonds 💎. Count them all!,3.5,True,False,angry
+1,8,visual,How many fish 🐟 are swimming?,6.34,True,False,angry
+1,9,visual,How many stars ⭐ can you count?,5.99,True,False,angry
+1,9,visual,Count the apples 🍎 in the picture,2.95,True,False,angry
+1,9,visual,How many circles 🔵 do you see?,2.4,True,False,angry
+1,9,visual,Look at these hearts ❤️. How many are there?,4.47,True,False,angry
+1,9,visual,Count the balloons 🎈 floating here,2.43,True,False,angry
+1,9,visual,How many flowers 🌸 are blooming?,5.03,True,False,angry
+1,9,visual,Count the cars 🚗 on the road,2.71,True,False,angry
+1,9,visual,How many cats 🐱 are playing?,2.88,True,False,angry
+1,9,visual,Look at the diamonds 💎. Count them all!,2.91,True,False,angry
+1,9,visual,How many fish 🐟 are swimming?,6.49,True,False,angry
+1,9,visual,How many stars ⭐ can you count?,5.99,True,False,angry
+1,9,visual,Count the apples 🍎 in the picture,2.95,True,False,angry
+1,9,visual,How many circles 🔵 do you see?,2.4,True,False,angry
+1,9,visual,Look at these hearts ❤️. How many are there?,4.47,True,False,angry
+1,9,visual,Count the balloons 🎈 floating here,2.43,True,False,angry
+1,9,visual,How many flowers 🌸 are blooming?,5.03,True,False,angry
+1,9,visual,Count the cars 🚗 on the road,2.71,True,False,angry
+1,9,visual,How many cats 🐱 are playing?,2.88,True,False,angry
+1,9,visual,Look at the diamonds 💎. Count them all!,2.91,True,False,angry
+1,9,visual,How many fish 🐟 are swimming?,6.49,True,False,angry
+1,9,visual,How many fish 🐟 are swimming?,43.95,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.99,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.99,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,3.62,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.99,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,3.62,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.1,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.99,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,3.62,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.1,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.29,True,False,angry
+1,10,visual,How many stars ⭐ can you count?,7.63,True,False,angry
+1,10,visual,Count the apples 🍎 in the picture,2.25,True,False,angry
+1,10,visual,How many circles 🔵 do you see?,2.69,True,False,angry
+1,10,visual,Look at these hearts ❤️. How many are there?,4.07,True,False,angry
+1,10,visual,Count the balloons 🎈 floating here,2.77,True,False,angry
+1,10,visual,How many flowers 🌸 are blooming?,4.46,True,False,angry
+1,10,visual,Count the cars 🚗 on the road,2.56,True,False,angry
+1,10,visual,How many cats 🐱 are playing?,2.61,True,False,angry
+1,10,visual,Look at the diamonds 💎. Count them all!,7.23,True,False,angry
+1,10,visual,How many fish 🐟 are swimming?,7.31,True,False,angry
+1,10,auditory,Clap sound plays 2 times. How many claps did you hear?,4.98,True,False,angry
+1,10,auditory,Bell rings 4 times. How many bells did you hear?,5.91,True,False,angry
+1,10,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",8.11,True,False,angry
+1,10,auditory,Drum beats 5 times. How many drum beats were there?,5.62,True,False,angry
+1,10,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",10.48,True,False,angry
+1,10,auditory,Snap fingers 3 times. How many snaps did you hear?,4.68,True,False,angry
+1,10,auditory,"Voice says: ""One… two."" How many numbers did I count?",7.86,True,False,angry
+1,10,auditory,Knock sound 6 times. How many knocks did you hear?,10.51,True,False,angry
+1,10,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",9.63,False,False,angry
+1,10,auditory,Clap 1 time. How many claps did you hear?,14.23,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,10.91,True,False,angry
+1,10,kinesthetic,kinesthetic_task_2.html,6.58,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,5.26,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,2.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_5.html,4.02,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,5.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,5.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,3.9,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,5.22,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,6.46,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,17.95,True,False,angry
+1,10,kinesthetic,kinesthetic_task_1.html,2.83,True,False,neutral
+1,10,kinesthetic,kinesthetic_task_2.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_3.html,0.34,True,False,angry
+1,10,kinesthetic,kinesthetic_task_4.html,0.23,True,False,fear
+1,10,kinesthetic,kinesthetic_task_5.html,0.28,True,False,angry
+1,10,kinesthetic,kinesthetic_task_6.html,0.4,True,False,angry
+1,10,kinesthetic,kinesthetic_task_7.html,0.25,True,False,angry
+1,10,kinesthetic,kinesthetic_task_8.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_9.html,0.15,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.16,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.61,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,0.84,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.05,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.51,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.7,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,1.89,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.12,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.32,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.57,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,2.99,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,3.62,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.1,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.29,True,False,angry
+1,10,kinesthetic,kinesthetic_task_10.html,4.53,True,False,angry
+1,11,visual,How many stars ⭐ can you count?,13.36,True,False,angry
+1,11,visual,Count the apples 🍎 in the picture,2.99,True,False,angry
+1,11,visual,How many circles 🔵 do you see?,2.39,True,False,angry
+1,11,visual,Look at these hearts ❤️. How many are there?,4.09,True,False,angry
+1,11,visual,Count the balloons 🎈 floating here,2.86,True,False,angry
+1,11,visual,How many flowers 🌸 are blooming?,6.55,True,False,angry
+1,11,visual,Count the cars 🚗 on the road,4.86,True,False,angry
+1,11,visual,How many cats 🐱 are playing?,2.78,True,False,angry
+1,11,visual,Look at the diamonds 💎. Count them all!,76.38,True,False,fear
+1,11,visual,How many fish 🐟 are swimming?,6.09,True,False,angry
+1,12,visual,How many stars ⭐ can you count?,9.53,True,False,angry
+1,12,visual,Count the apples 🍎 in the picture,3.93,True,False,angry
+1,12,visual,How many circles 🔵 do you see?,3.08,True,False,angry
+1,12,visual,Look at these hearts ❤️. How many are there?,3.73,True,False,angry
+1,12,visual,Count the balloons 🎈 floating here,3.52,True,False,angry
+1,12,visual,How many flowers 🌸 are blooming?,4.8,True,False,angry
+1,12,visual,Count the cars 🚗 on the road,2.46,True,False,angry
+1,12,visual,How many cats 🐱 are playing?,3.2,True,False,angry
+1,12,visual,Look at the diamonds 💎. Count them all!,3.62,True,False,angry
+1,12,visual,How many fish 🐟 are swimming?,6.68,True,False,angry
+1,12,visual,How many stars ⭐ can you count?,9.53,True,False,angry
+1,12,visual,Count the apples 🍎 in the picture,3.93,True,False,angry
+1,12,visual,How many circles 🔵 do you see?,3.08,True,False,angry
+1,12,visual,Look at these hearts ❤️. How many are there?,3.73,True,False,angry
+1,12,visual,Count the balloons 🎈 floating here,3.52,True,False,angry
+1,12,visual,How many flowers 🌸 are blooming?,4.8,True,False,angry
+1,12,visual,Count the cars 🚗 on the road,2.46,True,False,angry
+1,12,visual,How many cats 🐱 are playing?,3.2,True,False,angry
+1,12,visual,Look at the diamonds 💎. Count them all!,3.62,True,False,angry
+1,12,visual,How many fish 🐟 are swimming?,6.68,True,False,angry
+1,12,auditory,Clap sound plays 2 times. How many claps did you hear?,5.21,True,False,angry
+1,12,auditory,Bell rings 4 times. How many bells did you hear?,1.71,False,False,angry
+1,12,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.2,False,False,angry
+1,12,auditory,Drum beats 5 times. How many drum beats were there?,1.79,False,False,angry
+1,12,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",4.7,True,False,angry
+1,12,auditory,Snap fingers 3 times. How many snaps did you hear?,2.49,True,False,angry
+1,12,auditory,"Voice says: ""One… two."" How many numbers did I count?",6.09,False,False,angry
+1,12,auditory,Knock sound 6 times. How many knocks did you hear?,3.55,True,False,angry
+1,12,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.7,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,12.38,False,False,angry
+1,12,visual,How many stars ⭐ can you count?,9.53,True,False,angry
+1,12,visual,Count the apples 🍎 in the picture,3.93,True,False,angry
+1,12,visual,How many circles 🔵 do you see?,3.08,True,False,angry
+1,12,visual,Look at these hearts ❤️. How many are there?,3.73,True,False,angry
+1,12,visual,Count the balloons 🎈 floating here,3.52,True,False,angry
+1,12,visual,How many flowers 🌸 are blooming?,4.8,True,False,angry
+1,12,visual,Count the cars 🚗 on the road,2.46,True,False,angry
+1,12,visual,How many cats 🐱 are playing?,3.2,True,False,angry
+1,12,visual,Look at the diamonds 💎. Count them all!,3.62,True,False,angry
+1,12,visual,How many fish 🐟 are swimming?,6.68,True,False,angry
+1,12,auditory,Clap sound plays 2 times. How many claps did you hear?,5.21,True,False,angry
+1,12,auditory,Bell rings 4 times. How many bells did you hear?,1.71,False,False,angry
+1,12,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.2,False,False,angry
+1,12,auditory,Drum beats 5 times. How many drum beats were there?,1.79,False,False,angry
+1,12,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",4.7,True,False,angry
+1,12,auditory,Snap fingers 3 times. How many snaps did you hear?,2.49,True,False,angry
+1,12,auditory,"Voice says: ""One… two."" How many numbers did I count?",6.09,False,False,angry
+1,12,auditory,Knock sound 6 times. How many knocks did you hear?,3.55,True,False,angry
+1,12,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.7,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,12.38,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,17.05,False,False,angry
+1,12,visual,How many stars ⭐ can you count?,9.53,True,False,angry
+1,12,visual,Count the apples 🍎 in the picture,3.93,True,False,angry
+1,12,visual,How many circles 🔵 do you see?,3.08,True,False,angry
+1,12,visual,Look at these hearts ❤️. How many are there?,3.73,True,False,angry
+1,12,visual,Count the balloons 🎈 floating here,3.52,True,False,angry
+1,12,visual,How many flowers 🌸 are blooming?,4.8,True,False,angry
+1,12,visual,Count the cars 🚗 on the road,2.46,True,False,angry
+1,12,visual,How many cats 🐱 are playing?,3.2,True,False,angry
+1,12,visual,Look at the diamonds 💎. Count them all!,3.62,True,False,angry
+1,12,visual,How many fish 🐟 are swimming?,6.68,True,False,angry
+1,12,auditory,Clap sound plays 2 times. How many claps did you hear?,5.21,True,False,angry
+1,12,auditory,Bell rings 4 times. How many bells did you hear?,1.71,False,False,angry
+1,12,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.2,False,False,angry
+1,12,auditory,Drum beats 5 times. How many drum beats were there?,1.79,False,False,angry
+1,12,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",4.7,True,False,angry
+1,12,auditory,Snap fingers 3 times. How many snaps did you hear?,2.49,True,False,angry
+1,12,auditory,"Voice says: ""One… two."" How many numbers did I count?",6.09,False,False,angry
+1,12,auditory,Knock sound 6 times. How many knocks did you hear?,3.55,True,False,angry
+1,12,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.7,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,12.38,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,17.05,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,25.58,False,False,angry
+1,12,visual,How many stars ⭐ can you count?,9.53,True,False,angry
+1,12,visual,Count the apples 🍎 in the picture,3.93,True,False,angry
+1,12,visual,How many circles 🔵 do you see?,3.08,True,False,angry
+1,12,visual,Look at these hearts ❤️. How many are there?,3.73,True,False,angry
+1,12,visual,Count the balloons 🎈 floating here,3.52,True,False,angry
+1,12,visual,How many flowers 🌸 are blooming?,4.8,True,False,angry
+1,12,visual,Count the cars 🚗 on the road,2.46,True,False,angry
+1,12,visual,How many cats 🐱 are playing?,3.2,True,False,angry
+1,12,visual,Look at the diamonds 💎. Count them all!,3.62,True,False,angry
+1,12,visual,How many fish 🐟 are swimming?,6.68,True,False,angry
+1,12,auditory,Clap sound plays 2 times. How many claps did you hear?,5.21,True,False,angry
+1,12,auditory,Bell rings 4 times. How many bells did you hear?,1.71,False,False,angry
+1,12,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.2,False,False,angry
+1,12,auditory,Drum beats 5 times. How many drum beats were there?,1.79,False,False,angry
+1,12,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",4.7,True,False,angry
+1,12,auditory,Snap fingers 3 times. How many snaps did you hear?,2.49,True,False,angry
+1,12,auditory,"Voice says: ""One… two."" How many numbers did I count?",6.09,False,False,angry
+1,12,auditory,Knock sound 6 times. How many knocks did you hear?,3.55,True,False,angry
+1,12,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.7,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,12.38,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,17.05,False,False,angry
+1,12,auditory,Clap 1 time. How many claps did you hear?,25.58,False,False,angry
+1,12,kinesthetic,kinesthetic_task_1.html,5.69,True,False,angry
+1,12,kinesthetic,kinesthetic_task_2.html,4.11,True,False,angry
+1,12,kinesthetic,kinesthetic_task_3.html,3.09,True,False,angry
+1,12,kinesthetic,kinesthetic_task_4.html,1.96,True,False,angry
+1,12,kinesthetic,kinesthetic_task_5.html,5.18,True,False,angry
+1,12,kinesthetic,kinesthetic_task_6.html,9.27,True,False,angry
+1,12,kinesthetic,kinesthetic_task_7.html,7.94,True,False,angry
+1,12,kinesthetic,kinesthetic_task_8.html,5.76,True,False,angry
+1,12,kinesthetic,kinesthetic_task_9.html,15.66,True,False,angry
+1,12,kinesthetic,kinesthetic_task_10.html,4.33,True,False,angry
+1,13,visual,How many stars ⭐ can you count?,29.96,False,False,calm
+1,13,visual,Count the apples 🍎 in the picture,4.35,False,False,neutral
+1,13,visual,How many circles 🔵 do you see?,3.74,True,False,focused
+1,13,visual,Look at these hearts ❤️. How many are there?,4.48,True,False,calm
+1,13,visual,Count the balloons 🎈 floating here,3.08,True,False,neutral
+1,13,visual,How many flowers 🌸 are blooming?,3.89,True,False,frustrated
+1,13,visual,Count the cars 🚗 on the road,2.93,False,False,neutral
+1,13,visual,How many cats 🐱 are playing?,2.05,True,False,frustrated
+1,13,visual,Look at the diamonds 💎. Count them all!,3.6,True,False,focused
+1,13,visual,How many fish 🐟 are swimming?,4.89,True,False,neutral
+1,13,visual,How many stars ⭐ can you count?,29.96,False,False,calm
+1,13,visual,Count the apples 🍎 in the picture,4.35,False,False,neutral
+1,13,visual,How many circles 🔵 do you see?,3.74,True,False,focused
+1,13,visual,Look at these hearts ❤️. How many are there?,4.48,True,False,calm
+1,13,visual,Count the balloons 🎈 floating here,3.08,True,False,neutral
+1,13,visual,How many flowers 🌸 are blooming?,3.89,True,False,frustrated
+1,13,visual,Count the cars 🚗 on the road,2.93,False,False,neutral
+1,13,visual,How many cats 🐱 are playing?,2.05,True,False,frustrated
+1,13,visual,Look at the diamonds 💎. Count them all!,3.6,True,False,focused
+1,13,visual,How many fish 🐟 are swimming?,4.89,True,False,neutral
+1,13,auditory,Clap sound plays 2 times. How many claps did you hear?,7.47,False,False,engaged
+1,13,auditory,Bell rings 4 times. How many bells did you hear?,1.92,True,False,neutral
+1,13,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",14.3,True,False,frustrated
+1,13,auditory,Drum beats 5 times. How many drum beats were there?,4.22,False,False,frustrated
+1,13,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",2.02,False,False,frustrated
+1,13,auditory,Snap fingers 3 times. How many snaps did you hear?,1.51,False,False,calm
+1,13,auditory,"Voice says: ""One… two."" How many numbers did I count?",1.14,False,False,frustrated
+1,13,auditory,Knock sound 6 times. How many knocks did you hear?,1.17,True,False,happy
+1,13,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",0.65,False,False,focused
+1,13,auditory,Clap 1 time. How many claps did you hear?,1.13,False,False,focused
+1,14,visual,How many stars ⭐ can you count?,8.48,True,False,engaged
+1,14,visual,Count the apples 🍎 in the picture,3.94,True,False,frustrated
+1,14,visual,How many circles 🔵 do you see?,2.59,True,False,focused
+1,14,visual,Look at these hearts ❤️. How many are there?,3.59,True,False,engaged
+1,14,visual,Count the balloons 🎈 floating here,2.9,True,False,neutral
+1,14,visual,How many flowers 🌸 are blooming?,4.69,True,False,sad
+1,14,visual,Count the cars 🚗 on the road,2.66,True,False,sad
+1,14,visual,How many cats 🐱 are playing?,2.19,True,False,frustrated
+1,14,visual,Look at the diamonds 💎. Count them all!,4.2,True,False,calm
+1,14,visual,How many fish 🐟 are swimming?,3.4,False,False,neutral
+1,14,visual,How many stars ⭐ can you count?,8.48,True,False,engaged
+1,14,visual,Count the apples 🍎 in the picture,3.94,True,False,frustrated
+1,14,visual,How many circles 🔵 do you see?,2.59,True,False,focused
+1,14,visual,Look at these hearts ❤️. How many are there?,3.59,True,False,engaged
+1,14,visual,Count the balloons 🎈 floating here,2.9,True,False,neutral
+1,14,visual,How many flowers 🌸 are blooming?,4.69,True,False,sad
+1,14,visual,Count the cars 🚗 on the road,2.66,True,False,sad
+1,14,visual,How many cats 🐱 are playing?,2.19,True,False,frustrated
+1,14,visual,Look at the diamonds 💎. Count them all!,4.2,True,False,calm
+1,14,visual,How many fish 🐟 are swimming?,3.4,False,False,neutral
+1,14,auditory,Clap sound plays 2 times. How many claps did you hear?,7.05,True,False,engaged
+1,14,auditory,Bell rings 4 times. How many bells did you hear?,6.02,True,False,neutral
+1,14,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",4.07,False,False,engaged
+1,14,auditory,Drum beats 5 times. How many drum beats were there?,1.06,False,False,neutral
+1,14,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",0.71,False,False,sad
+1,14,auditory,Snap fingers 3 times. How many snaps did you hear?,3.86,False,False,neutral
+1,14,auditory,"Voice says: ""One… two."" How many numbers did I count?",1.67,True,False,engaged
+1,14,auditory,Knock sound 6 times. How many knocks did you hear?,1.61,False,False,frustrated
+1,14,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.19,False,False,calm
+1,14,auditory,Clap 1 time. How many claps did you hear?,2.64,False,False,engaged
+1,14,visual,How many stars ⭐ can you count?,8.48,True,False,engaged
+1,14,visual,Count the apples 🍎 in the picture,3.94,True,False,frustrated
+1,14,visual,How many circles 🔵 do you see?,2.59,True,False,focused
+1,14,visual,Look at these hearts ❤️. How many are there?,3.59,True,False,engaged
+1,14,visual,Count the balloons 🎈 floating here,2.9,True,False,neutral
+1,14,visual,How many flowers 🌸 are blooming?,4.69,True,False,sad
+1,14,visual,Count the cars 🚗 on the road,2.66,True,False,sad
+1,14,visual,How many cats 🐱 are playing?,2.19,True,False,frustrated
+1,14,visual,Look at the diamonds 💎. Count them all!,4.2,True,False,calm
+1,14,visual,How many fish 🐟 are swimming?,3.4,False,False,neutral
+1,14,auditory,Clap sound plays 2 times. How many claps did you hear?,7.05,True,False,engaged
+1,14,auditory,Bell rings 4 times. How many bells did you hear?,6.02,True,False,neutral
+1,14,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",4.07,False,False,engaged
+1,14,auditory,Drum beats 5 times. How many drum beats were there?,1.06,False,False,neutral
+1,14,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",0.71,False,False,sad
+1,14,auditory,Snap fingers 3 times. How many snaps did you hear?,3.86,False,False,neutral
+1,14,auditory,"Voice says: ""One… two."" How many numbers did I count?",1.67,True,False,engaged
+1,14,auditory,Knock sound 6 times. How many knocks did you hear?,1.61,False,False,frustrated
+1,14,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.19,False,False,calm
+1,14,auditory,Clap 1 time. How many claps did you hear?,2.64,False,False,engaged
+1,14,kinesthetic,kinesthetic_task_1.html,3.37,True,False,focused
+1,14,kinesthetic,kinesthetic_task_2.html,7.01,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_3.html,4.14,True,False,focused
+1,14,kinesthetic,kinesthetic_task_4.html,1.68,True,False,engaged
+1,14,kinesthetic,kinesthetic_task_5.html,6.16,True,False,sad
+1,14,kinesthetic,kinesthetic_task_6.html,2.87,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_7.html,10.33,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_8.html,4.2,True,False,frustrated
+1,14,kinesthetic,kinesthetic_task_9.html,8.48,True,False,engaged
+1,14,kinesthetic,kinesthetic_task_10.html,3.7,True,False,happy
+1,14,visual,How many stars ⭐ can you count?,8.48,True,False,engaged
+1,14,visual,Count the apples 🍎 in the picture,3.94,True,False,frustrated
+1,14,visual,How many circles 🔵 do you see?,2.59,True,False,focused
+1,14,visual,Look at these hearts ❤️. How many are there?,3.59,True,False,engaged
+1,14,visual,Count the balloons 🎈 floating here,2.9,True,False,neutral
+1,14,visual,How many flowers 🌸 are blooming?,4.69,True,False,sad
+1,14,visual,Count the cars 🚗 on the road,2.66,True,False,sad
+1,14,visual,How many cats 🐱 are playing?,2.19,True,False,frustrated
+1,14,visual,Look at the diamonds 💎. Count them all!,4.2,True,False,calm
+1,14,visual,How many fish 🐟 are swimming?,3.4,False,False,neutral
+1,14,auditory,Clap sound plays 2 times. How many claps did you hear?,7.05,True,False,engaged
+1,14,auditory,Bell rings 4 times. How many bells did you hear?,6.02,True,False,neutral
+1,14,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",4.07,False,False,engaged
+1,14,auditory,Drum beats 5 times. How many drum beats were there?,1.06,False,False,neutral
+1,14,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",0.71,False,False,sad
+1,14,auditory,Snap fingers 3 times. How many snaps did you hear?,3.86,False,False,neutral
+1,14,auditory,"Voice says: ""One… two."" How many numbers did I count?",1.67,True,False,engaged
+1,14,auditory,Knock sound 6 times. How many knocks did you hear?,1.61,False,False,frustrated
+1,14,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",2.19,False,False,calm
+1,14,auditory,Clap 1 time. How many claps did you hear?,2.64,False,False,engaged
+1,14,kinesthetic,kinesthetic_task_1.html,3.37,True,False,focused
+1,14,kinesthetic,kinesthetic_task_2.html,7.01,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_3.html,4.14,True,False,focused
+1,14,kinesthetic,kinesthetic_task_4.html,1.68,True,False,engaged
+1,14,kinesthetic,kinesthetic_task_5.html,6.16,True,False,sad
+1,14,kinesthetic,kinesthetic_task_6.html,2.87,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_7.html,10.33,True,False,neutral
+1,14,kinesthetic,kinesthetic_task_8.html,4.2,True,False,frustrated
+1,14,kinesthetic,kinesthetic_task_9.html,8.48,True,False,engaged
+1,14,kinesthetic,kinesthetic_task_10.html,3.7,True,False,happy
+1,14,kinesthetic,kinesthetic_task_10.html,5.92,True,False,happy
+1,15,visual,How many stars ⭐ can you count?,3.09,False,False,sad
+1,15,visual,Count the apples 🍎 in the picture,0.76,False,False,calm
+1,15,visual,How many circles 🔵 do you see?,0.72,False,False,happy
+1,15,visual,Look at these hearts ❤️. How many are there?,0.18,False,False,focused
+1,15,visual,Count the balloons 🎈 floating here,2.28,False,False,neutral
+1,15,visual,How many flowers 🌸 are blooming?,2.1,False,False,focused
+1,15,visual,Count the cars 🚗 on the road,2.48,True,False,engaged
+1,15,visual,How many cats 🐱 are playing?,1.91,True,False,calm
+1,15,visual,Look at the diamonds 💎. Count them all!,2.47,False,False,frustrated
+1,15,visual,How many fish 🐟 are swimming?,1.04,False,False,engaged
+1,15,visual,How many stars ⭐ can you count?,3.09,False,False,sad
+1,15,visual,Count the apples 🍎 in the picture,0.76,False,False,calm
+1,15,visual,How many circles 🔵 do you see?,0.72,False,False,happy
+1,15,visual,Look at these hearts ❤️. How many are there?,0.18,False,False,focused
+1,15,visual,Count the balloons 🎈 floating here,2.28,False,False,neutral
+1,15,visual,How many flowers 🌸 are blooming?,2.1,False,False,focused
+1,15,visual,Count the cars 🚗 on the road,2.48,True,False,engaged
+1,15,visual,How many cats 🐱 are playing?,1.91,True,False,calm
+1,15,visual,Look at the diamonds 💎. Count them all!,2.47,False,False,frustrated
+1,15,visual,How many fish 🐟 are swimming?,1.04,False,False,engaged
+1,15,auditory,Clap sound plays 2 times. How many claps did you hear?,2.59,False,False,neutral
+1,15,auditory,Bell rings 4 times. How many bells did you hear?,0.44,False,False,engaged
+1,15,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.3,False,False,engaged
+1,15,auditory,Drum beats 5 times. How many drum beats were there?,1.08,False,False,frustrated
+1,15,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",2.32,False,False,sad
+1,15,auditory,Snap fingers 3 times. How many snaps did you hear?,1.95,False,False,focused
+1,15,auditory,"Voice says: ""One… two."" How many numbers did I count?",2.22,False,False,focused
+1,15,auditory,Knock sound 6 times. How many knocks did you hear?,1.3,False,False,sad
+1,15,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",1.06,False,False,focused
+1,15,auditory,Clap 1 time. How many claps did you hear?,3.14,True,False,sad
+1,15,visual,How many stars ⭐ can you count?,3.09,False,False,sad
+1,15,visual,Count the apples 🍎 in the picture,0.76,False,False,calm
+1,15,visual,How many circles 🔵 do you see?,0.72,False,False,happy
+1,15,visual,Look at these hearts ❤️. How many are there?,0.18,False,False,focused
+1,15,visual,Count the balloons 🎈 floating here,2.28,False,False,neutral
+1,15,visual,How many flowers 🌸 are blooming?,2.1,False,False,focused
+1,15,visual,Count the cars 🚗 on the road,2.48,True,False,engaged
+1,15,visual,How many cats 🐱 are playing?,1.91,True,False,calm
+1,15,visual,Look at the diamonds 💎. Count them all!,2.47,False,False,frustrated
+1,15,visual,How many fish 🐟 are swimming?,1.04,False,False,engaged
+1,15,auditory,Clap sound plays 2 times. How many claps did you hear?,2.59,False,False,neutral
+1,15,auditory,Bell rings 4 times. How many bells did you hear?,0.44,False,False,engaged
+1,15,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.3,False,False,engaged
+1,15,auditory,Drum beats 5 times. How many drum beats were there?,1.08,False,False,frustrated
+1,15,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",2.32,False,False,sad
+1,15,auditory,Snap fingers 3 times. How many snaps did you hear?,1.95,False,False,focused
+1,15,auditory,"Voice says: ""One… two."" How many numbers did I count?",2.22,False,False,focused
+1,15,auditory,Knock sound 6 times. How many knocks did you hear?,1.3,False,False,sad
+1,15,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",1.06,False,False,focused
+1,15,auditory,Clap 1 time. How many claps did you hear?,3.14,True,False,sad
+1,15,kinesthetic,kinesthetic_task_1.html,11.9,True,False,neutral
+1,15,kinesthetic,kinesthetic_task_2.html,4.23,True,False,frustrated
+1,15,kinesthetic,kinesthetic_task_3.html,3.58,True,False,focused
+1,15,kinesthetic,kinesthetic_task_4.html,3.35,True,False,calm
+1,15,kinesthetic,kinesthetic_task_5.html,9.75,True,False,frustrated
+1,15,kinesthetic,kinesthetic_task_6.html,3.71,True,False,engaged
+1,15,kinesthetic,kinesthetic_task_7.html,13.57,True,False,calm
+1,15,kinesthetic,kinesthetic_task_8.html,7.72,True,False,sad
+1,15,kinesthetic,kinesthetic_task_9.html,10.18,True,False,calm
+1,15,kinesthetic,kinesthetic_task_10.html,7.72,True,False,frustrated
+1,15,visual,How many stars ⭐ can you count?,3.09,False,False,sad
+1,15,visual,Count the apples 🍎 in the picture,0.76,False,False,calm
+1,15,visual,How many circles 🔵 do you see?,0.72,False,False,happy
+1,15,visual,Look at these hearts ❤️. How many are there?,0.18,False,False,focused
+1,15,visual,Count the balloons 🎈 floating here,2.28,False,False,neutral
+1,15,visual,How many flowers 🌸 are blooming?,2.1,False,False,focused
+1,15,visual,Count the cars 🚗 on the road,2.48,True,False,engaged
+1,15,visual,How many cats 🐱 are playing?,1.91,True,False,calm
+1,15,visual,Look at the diamonds 💎. Count them all!,2.47,False,False,frustrated
+1,15,visual,How many fish 🐟 are swimming?,1.04,False,False,engaged
+1,15,auditory,Clap sound plays 2 times. How many claps did you hear?,2.59,False,False,neutral
+1,15,auditory,Bell rings 4 times. How many bells did you hear?,0.44,False,False,engaged
+1,15,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.3,False,False,engaged
+1,15,auditory,Drum beats 5 times. How many drum beats were there?,1.08,False,False,frustrated
+1,15,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",2.32,False,False,sad
+1,15,auditory,Snap fingers 3 times. How many snaps did you hear?,1.95,False,False,focused
+1,15,auditory,"Voice says: ""One… two."" How many numbers did I count?",2.22,False,False,focused
+1,15,auditory,Knock sound 6 times. How many knocks did you hear?,1.3,False,False,sad
+1,15,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",1.06,False,False,focused
+1,15,auditory,Clap 1 time. How many claps did you hear?,3.14,True,False,sad
+1,15,kinesthetic,kinesthetic_task_1.html,11.9,True,False,neutral
+1,15,kinesthetic,kinesthetic_task_2.html,4.23,True,False,frustrated
+1,15,kinesthetic,kinesthetic_task_3.html,3.58,True,False,focused
+1,15,kinesthetic,kinesthetic_task_4.html,3.35,True,False,calm
+1,15,kinesthetic,kinesthetic_task_5.html,9.75,True,False,frustrated
+1,15,kinesthetic,kinesthetic_task_6.html,3.71,True,False,engaged
+1,15,kinesthetic,kinesthetic_task_7.html,13.57,True,False,calm
+1,15,kinesthetic,kinesthetic_task_8.html,7.72,True,False,sad
+1,15,kinesthetic,kinesthetic_task_9.html,10.18,True,False,calm
+1,15,kinesthetic,kinesthetic_task_10.html,7.72,True,False,frustrated
+1,15,kinesthetic,kinesthetic_task_10.html,9.58,True,False,frustrated
+1,16,visual,How many stars ⭐ can you count?,7.75,True,False,engaged
+1,16,visual,Count the apples 🍎 in the picture,2.13,True,False,happy
+1,16,visual,How many circles 🔵 do you see?,2.27,True,False,focused
+1,16,visual,Look at these hearts ❤️. How many are there?,3.63,False,False,focused
+1,16,visual,Count the balloons 🎈 floating here,1.92,False,False,sad
+1,16,visual,How many flowers 🌸 are blooming?,2.46,False,False,sad
+1,16,visual,Count the cars 🚗 on the road,1.47,False,False,engaged
+1,16,visual,How many cats 🐱 are playing?,8.11,True,False,sad
+1,16,visual,Look at the diamonds 💎. Count them all!,1.45,False,False,calm
+1,16,visual,How many fish 🐟 are swimming?,1.33,False,False,frustrated
+1,16,auditory,Clap sound plays 2 times. How many claps did you hear?,4.89,False,False,frustrated
+1,16,auditory,Clap sound plays 2 times. How many claps did you hear?,6.32,False,True,frustrated
+1,16,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",33.04,False,True,calm
+1,16,auditory,Drum beats 5 times. How many drum beats were there?,1.88,False,True,sad
+1,16,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",4.65,False,True,neutral
+1,16,auditory,Snap fingers 3 times. How many snaps did you hear?,0.57,False,True,focused
+1,16,auditory,"Voice says: ""One… two."" How many numbers did I count?",0.45,False,True,focused
+1,16,auditory,Knock sound 6 times. How many knocks did you hear?,0.45,False,True,calm
+1,16,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",0.39,False,True,focused
+1,16,auditory,Clap 1 time. How many claps did you hear?,0.46,False,True,happy
+1,17,visual,How many stars ⭐ can you count?,3.82,False,False,engaged
+1,17,visual,Count the apples 🍎 in the picture,1.98,True,False,frustrated
+1,17,visual,How many circles 🔵 do you see?,1.14,False,False,calm
+1,17,visual,Look at these hearts ❤️. How many are there?,1.0,False,False,focused
+1,17,visual,Count the balloons 🎈 floating here,1.14,False,False,focused
+1,17,visual,How many flowers 🌸 are blooming?,7.14,False,False,calm
+1,17,visual,Count the cars 🚗 on the road,1.67,False,False,engaged
+1,17,visual,How many cats 🐱 are playing?,1.29,True,False,focused
+1,17,visual,Look at the diamonds 💎. Count them all!,2.6,False,False,happy
+1,17,visual,How many fish 🐟 are swimming?,8.87,False,False,focused
+1,18,visual,How many stars ⭐ can you count?,4.56,False,False,sad
+1,18,visual,Count the apples 🍎 in the picture,0.87,False,False,sad
+1,18,visual,How many circles 🔵 do you see?,0.91,False,False,focused
+1,18,visual,Look at these hearts ❤️. How many are there?,2.12,False,False,engaged
+1,18,visual,Count the balloons 🎈 floating here,1.61,False,False,engaged
+1,18,visual,How many flowers 🌸 are blooming?,1.48,False,False,sad
+1,18,visual,Count the cars 🚗 on the road,8.8,False,False,happy
+1,18,visual,How many cats 🐱 are playing?,1.2,False,False,sad
+1,18,visual,Look at the diamonds 💎. Count them all!,1.05,False,False,focused
+1,18,visual,How many fish 🐟 are swimming?,4.09,False,False,engaged
+1,18,auditory,Clap sound plays 2 times. How many claps did you hear?,3.65,False,False,happy
+1,18,auditory,Bell rings 4 times. How many bells did you hear?,1.02,False,False,happy
+1,18,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.03,False,False,sad
+1,18,auditory,Drum beats 5 times. How many drum beats were there?,1.15,False,False,frustrated
+1,18,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",1.35,False,False,calm
+1,18,auditory,Snap fingers 3 times. How many snaps did you hear?,0.9,False,False,engaged
+1,18,auditory,"Voice says: ""One… two."" How many numbers did I count?",2.92,False,False,happy
+1,18,auditory,Knock sound 6 times. How many knocks did you hear?,0.98,False,False,happy
+1,18,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",0.78,False,False,focused
+1,18,auditory,Clap 1 time. How many claps did you hear?,1.36,True,False,frustrated
+1,18,kinesthetic,kinesthetic_task_1.html,5.38,True,False,focused
+1,18,kinesthetic,kinesthetic_task_2.html,7.11,True,False,engaged
+1,18,kinesthetic,kinesthetic_task_3.html,8.64,True,False,focused
+1,18,kinesthetic,kinesthetic_task_4.html,4.43,True,False,frustrated
+1,18,kinesthetic,kinesthetic_task_5.html,57.46,True,False,happy
+1,18,kinesthetic,kinesthetic_task_6.html,4.25,True,False,happy
+1,18,kinesthetic,kinesthetic_task_7.html,8.67,True,False,happy
+1,18,kinesthetic,kinesthetic_task_8.html,8.73,True,False,happy
+1,18,kinesthetic,kinesthetic_task_9.html,11.93,True,False,sad
+1,18,kinesthetic,kinesthetic_task_10.html,6.06,True,False,neutral
+1,18,kinesthetic,kinesthetic_task_1.html,5.38,True,False,focused
+1,18,kinesthetic,kinesthetic_task_2.html,7.11,True,False,engaged
+1,18,kinesthetic,kinesthetic_task_3.html,8.64,True,False,focused
+1,18,kinesthetic,kinesthetic_task_4.html,4.43,True,False,frustrated
+1,18,kinesthetic,kinesthetic_task_5.html,57.46,True,False,happy
+1,18,kinesthetic,kinesthetic_task_6.html,4.25,True,False,happy
+1,18,kinesthetic,kinesthetic_task_7.html,8.67,True,False,happy
+1,18,kinesthetic,kinesthetic_task_8.html,8.73,True,False,happy
+1,18,kinesthetic,kinesthetic_task_9.html,11.93,True,False,sad
+1,18,kinesthetic,kinesthetic_task_10.html,6.06,True,False,neutral
+1,18,kinesthetic,kinesthetic_task_10.html,25.18,True,False,neutral
+1,19,visual,How many stars ⭐ can you count?,5.58,False,False,calm
+1,19,visual,Count the apples 🍎 in the picture,2.08,True,False,sad
+1,19,visual,How many circles 🔵 do you see?,2.2,True,False,sad
+1,19,visual,Look at these hearts ❤️. How many are there?,3.45,True,False,happy
+1,19,visual,Count the balloons 🎈 floating here,1.64,True,False,engaged
+1,19,visual,How many flowers 🌸 are blooming?,11.48,True,False,neutral
+1,19,visual,Count the cars 🚗 on the road,2.58,True,False,frustrated
+1,19,visual,How many cats 🐱 are playing?,1.79,True,False,neutral
+1,19,visual,Look at the diamonds 💎. Count them all!,4.09,True,False,neutral
+1,19,visual,How many fish 🐟 are swimming?,5.61,False,False,calm
+1,19,auditory,Clap sound plays 2 times. How many claps did you hear?,2.75,False,False,engaged
+1,19,auditory,Bell rings 4 times. How many bells did you hear?,1.19,False,False,frustrated
+1,19,auditory,"Voice says: ""One… two… three."" How many numbers did I say?",1.24,True,False,frustrated
+1,19,auditory,Drum beats 5 times. How many drum beats were there?,2.46,False,False,frustrated
+1,19,auditory,"Voice says: ""Dog… Dog… Dog… Dog."" How many times did I say Dog?",1.04,False,False,sad
+1,19,auditory,Snap fingers 3 times. How many snaps did you hear?,1.92,False,False,sad
+1,19,auditory,"Voice says: ""One… two."" How many numbers did I count?",3.76,False,False,engaged
+1,19,auditory,Knock sound 6 times. How many knocks did you hear?,1.79,False,False,neutral
+1,19,auditory,"Voice says: ""Cat… Cat… Cat."" How many times did I say Cat?",1.04,False,False,sad
+1,19,auditory,Clap 1 time. How many claps did you hear?,2.42,False,False,engaged
+1,19,kinesthetic,kinesthetic_task_1.html,4.44,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_2.html,7.76,True,False,focused
+1,19,kinesthetic,kinesthetic_task_3.html,2.8,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_4.html,3.39,True,False,frustrated
+1,19,kinesthetic,kinesthetic_task_5.html,2.48,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_6.html,0.39,True,False,calm
+1,19,kinesthetic,kinesthetic_task_7.html,0.37,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_8.html,0.16,True,False,frustrated
+1,19,kinesthetic,kinesthetic_task_9.html,0.32,True,False,sad
+1,19,kinesthetic,kinesthetic_task_10.html,0.22,True,False,calm
+1,19,kinesthetic,kinesthetic_task_1.html,4.44,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_2.html,7.76,True,False,focused
+1,19,kinesthetic,kinesthetic_task_3.html,2.8,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_4.html,3.39,True,False,frustrated
+1,19,kinesthetic,kinesthetic_task_5.html,2.48,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_6.html,0.39,True,False,calm
+1,19,kinesthetic,kinesthetic_task_7.html,0.37,True,False,engaged
+1,19,kinesthetic,kinesthetic_task_8.html,0.16,True,False,frustrated
+1,19,kinesthetic,kinesthetic_task_9.html,0.32,True,False,sad
+1,19,kinesthetic,kinesthetic_task_10.html,0.22,True,False,calm
+1,19,kinesthetic,kinesthetic_task_10.html,1.37,True,False,calm
